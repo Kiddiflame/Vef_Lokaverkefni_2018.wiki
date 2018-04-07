@@ -1,2 +1,2 @@
-Kristinn Logi Jakobsson
+Kristinn Logi Jakobsson  
 Daníel Arnarsson
