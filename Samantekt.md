@@ -4,7 +4,7 @@
 * Náðum að búa til template system fyrir síðuna
 
 ## Náði ekki
-* Náðum ekki að hósta almennilega
+* Náðum ekki að hosta almennilega
 * Náðum ekki að klára gagnagrunninn til að save-a gögnin sjálf
 * Náðum ekki að búa til library fyrir save-uð char sheets(tengt því fyrir ofan)
 
